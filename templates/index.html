@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dermatoloji sınıflandırma</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <section class="card">
+        <header class="hero">
+          <h1>Dermatoloji sınıflandırma</h1>
+          <p class="subtitle">
+            UCI Dermatology ile uyumlu <strong>34 özellik</strong> değerini (eğitimdeki sıra ile) girin;
+            PyTorch modeli <strong>6 hastalık sınıfı</strong> için olasılık üretir.
+          </p>
+        </header>
+
+        <p class="hint">
+          Özellikleri tek tek girebilir veya aşağıdaki kutuya virgül veya boşlukla ayırarak yapıştırabilirsiniz.
+        </p>
+
+        <div class="paste-row">
+          <label class="paste-label">
+            Toplu yapıştır (34 sayı)
+            <textarea
+              id="bulk-input"
+              rows="2"
+              placeholder="örn: 0.1, 0.2, 0.3, ... (34 adet)"
+              spellcheck="false"
+            ></textarea>
+          </label>
+          <button type="button" id="apply-bulk" class="btn-secondary">Kutulara uygula</button>
+        </div>
+
+        <form id="predict-form">
+          <div class="features-wrap">
+            <div id="features-grid" class="features-grid" aria-label="34 özellik girişi"></div>
+          </div>
+          <button type="submit" class="btn-primary">Tahmin yap</button>
+        </form>
+
+        <section id="result" class="result hidden">
+          <h2>Sonuç</h2>
+          <p id="predicted-class" class="prediction"></p>
+          <div id="probs"></div>
+        </section>
+
+        <p id="message" class="message"></p>
+      </section>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>

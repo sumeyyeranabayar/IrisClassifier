@@ -1,0 +1,26 @@
+# Sanal ortam (asla yüklemeyin — requirements.txt yeterli)
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# PyCharm / IDE
+.idea/
+
+# Model ağırlıkları (genelde çok büyük; GitHub’a koymayın)
+*.pth
+
+# Gizli anahtarlar
+.env
+.env.local
+
+# Windows
+Thumbs.db
+
+# Yerel not dosyaları
+iris_cursor.txt
